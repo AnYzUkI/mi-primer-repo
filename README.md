@@ -1,4 +1,4 @@
-\# Nuestro primer repositorio en GitHub
+# Nuestro primer repositorio en GitHub
 
 
 
@@ -6,5 +6,5 @@ Este es nuestro primer repositorio en GitHub, una plataforma de desarrollo colab
 
 
 
-!\[Logo de GitHub](imagenes/mgh\_github.png)
+![Logo de GitHub](imagenes/mgh_github.png)
 
