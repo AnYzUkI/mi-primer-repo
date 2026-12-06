@@ -1,4 +1,4 @@
-\# Markdown
+# Markdown
 
 
 
@@ -10,51 +10,51 @@ A Github, els arxius README que utilitzem per documentar els repositoris s'escri
 
 
 
-En ells, podem utilitzar diferents marques per formatar el text. Podem utilitzar \*cursives\*, \*\*negrites\*\*, o \*\*\*ambdues\*\*\*. També es pot utilitzar el símbol # per als encapçalaments:
+En ells, podem utilitzar diferents marques per formatar el text. Podem utilitzar *cursives*, **negrites**, o ***ambdues***. També es pot utilitzar el símbol # per als encapçalaments:
 
 
 
-\# De primer nivel
+# De primer nivel
 
-\## De segundo nivel
+## De segundo nivel
 
-\### De tercer nivel
+### De tercer nivel
 
-\###### Hasta de nivel 6
-
-
-
-També podem utilitzar \*\*llistes ordenades\*\*:
+###### Hasta de nivel 6
 
 
 
-1\. Item ordenat 1
-
-2\. Item ordenat 2
-
-3\. ...
+També podem utilitzar **llistes ordenades**:
 
 
 
-I \*\*llistes desordenades\*\*:
+1. Item ordenat 1
+
+2. Item ordenat 2
+
+3. ...
 
 
 
-\- Item 1
-
-\- Item 2...
+I **llistes desordenades**:
 
 
 
-E incloure \[enllaços](https://github.com/AlumnoDAM-MGH/mi-primer-repo) i com ja varem veure, també \*\*imatges\*\*:
+- Item 1
+
+- Item 2...
 
 
 
-!\[Logo de McGraw Hill y Octocat](imagenes/mgh\_github.png)
+E incloure [enllaços](https://github.com/AlumnoDAM-MGH/mi-primer-repo) i com ja varem veure, també **imatges**:
 
 
 
-A més, podem incloure \*\*codi\*\*, tant de forma inline com per exemple `este text`, com \*\*codi en bloc\*\*:
+![Logo de McGraw Hill y Octocat](imagenes/mgh_github.png)
+
+
+
+A més, podem incloure **codi**, tant de forma inline com per exemple `este text`, com **codi en bloc**:
 
 
 
@@ -65,4 +65,23 @@ String hola="Hola Mundo";
 System.out.println(hola);
 
 ```
+
+## Taules
+
+| Comanda | Funció |
+| --- | --- |
+| git pull | Actualitzar el repositori |
+| git add | Afegir fitxers |
+| git commit | Guardar els canvis |
+| git push | Pujar els canvis a GitHub |
+
+## Cites
+
+> Markdown és un llenguatge senzill que facilita la documentació de projectes informàtics.
+
+Encapçalament de primer nivell
+===
+
+Encapçalament de segon nivell
+---
 
